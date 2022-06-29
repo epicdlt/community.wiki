@@ -20,5 +20,9 @@ type Transaction struct {
 	
         // StateID is a CID to the state data at the time of this transaction
 	StateID string `json:"stateID"`
+
+        // PreviousID is the previous transaction ID in the chain
+	PreviousID string `json:"previousID"`
 }
 ```
+
