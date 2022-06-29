@@ -1,4 +1,4 @@
 Welcome to the community wiki!
 
-* [Data Models](data-models]
+* [Data Models](data-models)
 
