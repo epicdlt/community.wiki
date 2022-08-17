@@ -23,7 +23,7 @@ Welcome to the Epic wiki!
 * [Swaps](swaps) - for exchanging one form of value for another
 * [Staking/Voting](voting)
 
-## Awesome Features
+## Cool Future Use Cases
 
-* [Pay and Auth with JWTs](Payments,-Authentication-and-APIs)
+* [Payments, Authentication and APIs](Payments,-Authentication-and-APIs)
 
