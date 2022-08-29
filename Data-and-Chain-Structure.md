@@ -1,0 +1,11 @@
+## Genesis
+
+* There is one genesis transaction that all transactions lead back to. This transaction also issues the initial EPIC tokens that are required for transaction fees.
+* The genesis is also the origin of the `epic` [namespace](namespaces).
+
+## Metadata
+
+There are two things that require metadata:
+
+* Namespaces - these are all the separate chains representing different tokens. The metadata would include the type (eg: fungible tokens), any admin users that have special roles such as being able to mint, etc.
+* Users - these are for each user/company/organization. This would contain public keys (addresses) and other information. See [identity](identity)
