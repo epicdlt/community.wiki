@@ -7,5 +7,9 @@
 
 There are two things that require metadata:
 
-* Namespaces - these are all the separate chains representing different tokens. The metadata would include the type (eg: fungible tokens), any admin users that have special roles such as being able to mint, etc.
+* Namespaces - these are all the separate chains representing different tokens. The metadata would include the type (eg: fungible tokens), any admin users that have special roles such as being able to mint, etc. See [namespaces](namespaces)
 * Users - these are for each user/company/organization. This would contain public keys (addresses) and other information. See [identity](identity)
+
+## Namespace Chains
+
+* Each user has a separate chain in each namespace. This allows for massive parallelization and an easy way to shard data on both the namespace level and the user level within each shard.
