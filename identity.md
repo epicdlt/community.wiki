@@ -13,7 +13,10 @@ A lookup on a name will return:
     "name": "username",
     "description": "...",
     "image": "https://URL",
-    "addresses": ["0xADDRESS1"],
+    "addresses": ["0xADDRESS0"],
+    "signers": [{id:"@username"}],
+    "minSignatures": 2, // eg: 2 out of 3 signers
     // other data such as URLs for DNS, etc.
 }
 ```
+
