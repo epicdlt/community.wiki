@@ -7,10 +7,14 @@ Welcome to the Epic wiki!
 * Uses common cryptography that everyone can easily use
 * Low fees - ~$0.01 per transaction
 
-## General
+## General Background Topics
 
 * [Current blockchain use cases](Useful-blockchain-use-cases)
 * [Current Blockchain Issues](Issues-with-existing-blockchains)
+
+## Epic Topics
+
+* [Name Service / Identity](identity) 
 * [Namespaces](namespaces)
 * [Signing](signing)
 * [Consensus](consensus)
