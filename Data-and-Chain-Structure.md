@@ -13,3 +13,15 @@ There are two things that require metadata:
 ## Namespace Chains
 
 * Each user has a separate chain in each namespace. This allows for massive parallelization and an easy way to shard data on both the namespace level and the user level within each shard.
+* Each chain is a linked list of transactions.
+
+## Transactions
+
+```jsonc
+{
+    "transaction": {
+        // todo
+    }
+}
+```
+
