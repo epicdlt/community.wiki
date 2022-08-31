@@ -21,6 +21,10 @@ There are two things that require metadata:
 {
     "transaction": {
         // todo
+        "amount": "1.23",
+        "from": "fromuser",
+        "to": "touser",
+        "memo": "note about transaction", // this can be used for many things, but easy example is an invoice number to apply this to an invoice or an account number to credit a crypto exchange account for instance   
     }
 }
 ```
